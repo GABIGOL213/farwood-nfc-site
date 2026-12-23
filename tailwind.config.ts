@@ -5,20 +5,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        slate: {
-          950: "#030712"
-        },
-        accent: {
-          400: "#34d399",
-          500: "#10b981",
-          600: "#059669"
-        }
+        bark: "#21130c",
+        ink: "#f8eee2",
+        soft: "#c9b09a",
+        metal: "#dda36b",
+        hair: "#f8eee21f"
       },
-      boxShadow: {
-        glow: "0 20px 45px -18px rgba(16, 185, 129, 0.45)"
-      },
-      borderRadius: {
-        "4xl": "2rem"
+      fontFamily: {
+        sans: ["var(--font-body)", "Segoe UI", "sans-serif"],
+        display: ["var(--font-display)", "Georgia", "serif"]
       }
     }
   },

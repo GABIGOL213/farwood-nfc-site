@@ -1,20 +1,27 @@
-import type { Metadata } from "next";
-import { Manrope, Space_Grotesk } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Barlow, Lora } from "next/font/google";
 import "./globals.css";
 
-const manrope = Manrope({
+const barlow = Barlow({
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   variable: "--font-body"
 });
 
-const spaceGrotesk = Space_Grotesk({
+const lora = Lora({
   subsets: ["latin"],
+  weight: "500",
   variable: "--font-display"
 });
 
 export const metadata: Metadata = {
-  title: "FARWOOD | Digital Business Card",
-  description: "Contact FARWOOD quickly through email, WhatsApp, and website."
+  title: "Farouk Benchennaf | Farwood Timmerwerken",
+  description: "Sla het contact van Farwood Timmerwerken op, of bel, app of mail Farouk Benchennaf in Groningen."
+};
+
+export const viewport: Viewport = {
+  themeColor: "#21130c",
+  viewportFit: "cover"
 };
 
 export default function RootLayout({
@@ -23,8 +30,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${manrope.variable} ${spaceGrotesk.variable}`}>{children}</body>
+    <html lang="nl" className={`${barlow.variable} ${lora.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
